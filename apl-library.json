@@ -1,20 +1,20 @@
 {
-  "name": "autogen_wick",
-  "package": "autogen-wick",
-  "version": "1.0.0",
-  "title": "مكتبة autogen_wick — مكتبة autogen للغة APL للغة APL",
-  "description": "مكتبة autogen للغة APL. كلمات عربية للغة APL تلف حزمة autogen.",
-  "entry": "autogen_wick_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "autogen-wick"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "autogen_wick"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-autogen_wick"
+ "name": "autogen_wick",
+ "package": "autogen-wick",
+ "version": "1.0.0",
+ "title": "مكتبة autogen_wick للغة APL",
+ "description": "مكتبة autogen للغة APL. كلمات عربية للغة APL تلف حزمة autogen.",
+ "entry": "autogen_wick_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "autogen-wick"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "autogen_wick"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-autogen_wick"
 }
